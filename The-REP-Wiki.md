@@ -96,6 +96,8 @@ Completing achievements grants reputation bonuses:
 
 REP is compatible with Minecraft version 1.20.X and Forge. It should be compatible with most other mods, but specific interactions may vary.
 
+As noted earlier, the mod is primarily designed for single-player use due to its current implementation of reputation tracking.
+
 # 
 
 **Contributing**
