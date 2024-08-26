@@ -106,6 +106,12 @@ As noted earlier, the mod is primarily designed for single-player use due to its
 
 # 
 
+**Future Plans**
+
+Im considering implementing individual player reputation tracking for better multiplayer support.
+
+# 
+
 **Contributing**
 
 Contributions to REP are welcome! Please refer to my [contribution guidelines](https://github.com/Kubik-Modder/ReputationMod-1.0/blob/master/CONTRIBUTING.md) for more information on how to submit issues, feature requests, or code contributions. Donating on my [Patreon](https://www.patreon.com/KubikModder) page is also welcomed!
