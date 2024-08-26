@@ -1,5 +1,7 @@
 _**The REP Wiki**_
 
+![REP Image](https://files.oaiusercontent.com/file-D5ZYKeeDzrFqi11quNwjohQV?se=2024-08-26T03%3A17%3A29Z&sp=r&sv=2024-08-04&sr=b&rscc=max-age%3D299%2C%20immutable%2C%20private&rscd=attachment%3B%20filename%3Drep_pfp.png&sig=ErfI4X6V/%2BeaL9iioTQ5ommXhC6kZwzsr1Avef9w%2BPE%3D)
+
 # 
 
 **Introduction**
@@ -26,6 +28,16 @@ The core of this mod is the reputation system. Players start with a very good re
 * Reputation ranges from 0 (worst) to 100 (best).
 * Actions that decrease reputation: Killing villagers, iron golems, and other reputation-affecting entities.
 * Actions that increase reputation: Completing advancements, defeating boss mobs, trading with villagers.
+
+![100 Reputation](https://files.oaiusercontent.com/file-BvG6dYBe3dJweLesQWf4drFf?se=2024-08-26T03%3A18%3A57Z&sp=r&sv=2024-08-04&sr=b&rscc=max-age%3D299%2C%20immutable%2C%20private&rscd=attachment%3B%20filename%3D2024-08-26_03.29.17.png&sig=tGPjg7FIXH4flI7C3ThlF5hbHdCMR3o%2BnOvj5uA9CWM%3D)
+
+![80 Reputation](https://files.oaiusercontent.com/file-aa7pNNCTwubFXnhZtK8UHuZ1?se=2024-08-26T03%3A18%3A57Z&sp=r&sv=2024-08-04&sr=b&rscc=max-age%3D299%2C%20immutable%2C%20private&rscd=attachment%3B%20filename%3D2024-08-26_03.29.36.png&sig=G%2BQd98VsutqPRTVV%2BpiWkmTtFkXZg0UCmVabpmzv5AM%3D)
+
+![60 Reputation](https://files.oaiusercontent.com/file-ZnjlUINkuG1N3iLBjS9nT2ZP?se=2024-08-26T03%3A18%3A57Z&sp=r&sv=2024-08-04&sr=b&rscc=max-age%3D299%2C%20immutable%2C%20private&rscd=attachment%3B%20filename%3D2024-08-26_03.29.54.png&sig=DJxXCDp4GpIRGmy2RK6EIgnsYo0hRWjfJ9M6NdPcMuU%3D)
+
+![40 Reputation](https://files.oaiusercontent.com/file-7lWvIhSmMvFkdKSGmbGu6q6W?se=2024-08-26T03%3A18%3A57Z&sp=r&sv=2024-08-04&sr=b&rscc=max-age%3D299%2C%20immutable%2C%20private&rscd=attachment%3B%20filename%3D2024-08-26_03.30.15.png&sig=Iy%2BWFLLBXUhM6rMvDLzJKC/FQYEtbsSGKajiaS2HqYE%3D)
+
+![20 Reputation](https://files.oaiusercontent.com/file-9LgUiOXNpZC6u5KnMeOpNmL4?se=2024-08-26T03%3A18%3A57Z&sp=r&sv=2024-08-04&sr=b&rscc=max-age%3D299%2C%20immutable%2C%20private&rscd=attachment%3B%20filename%3D2024-08-26_03.30.31.png&sig=OzVN12RVTLLxg5VM37tne1NI5kSWTOf1dJOebNIq2Qo%3D)
 
 # 
 
