@@ -100,6 +100,12 @@ As noted earlier, the mod is primarily designed for single-player use due to its
 
 # 
 
+**Known Issues**
+
+* In multiplayer environments, all players share the same reputation score, which may lead to unexpected gameplay experiences.
+
+# 
+
 **Contributing**
 
 Contributions to REP are welcome! Please refer to my [contribution guidelines](https://github.com/Kubik-Modder/ReputationMod-1.0/blob/master/CONTRIBUTING.md) for more information on how to submit issues, feature requests, or code contributions. Donating on my [Patreon](https://www.patreon.com/KubikModder) page is also welcomed!
