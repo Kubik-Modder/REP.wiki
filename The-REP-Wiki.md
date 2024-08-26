@@ -12,7 +12,7 @@ REP is a Minecraft Forge mod that introduces a dynamic reputation system to the 
 
 **Installation**
 
-* Ensure you have Minecraft version 1.20.X and Forge installed.
+* Ensure you have Minecraft version 1.20.1 and Forge installed.
 * Download the latest version of REP [here](https://modrinth.com/project/rep).
 * Place the downloaded .jar file in your Minecraft mods folder.
 * Launch Minecraft with the Forge profile.
@@ -92,7 +92,7 @@ Completing achievements grants reputation bonuses:
 
 **Compatibility**
 
-REP is compatible with Minecraft version 1.20.X and Forge. It should be compatible with most other mods, but specific interactions may vary.
+REP is compatible with Minecraft version 1.20.1 and Forge. It should be compatible with most other mods, but specific interactions may vary.
 
 As noted earlier, the mod is primarily designed for single-player use due to its current implementation of reputation tracking.
 
