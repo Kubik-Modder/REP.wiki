@@ -23,8 +23,6 @@ REP is a Minecraft Forge mod that introduces a dynamic reputation system to the 
 
 REP is primarily designed for single-player experiences. The current implementation uses global variables to track reputation, which means in a multiplayer setting, all players share the same reputation score. Any reputation-altering event triggered by one player will affect all players equally. This design choice may lead to unexpected gameplay experiences in multiplayer environments.
 
-I am aware of this limitation and am considering options for future updates that could introduce individual player reputation tracking. For now, I recommend using this mod in single-player worlds for the best experience.
-
 # 
 
 **Features**
@@ -103,12 +101,6 @@ As noted earlier, the mod is primarily designed for single-player use due to its
 **Known Issues**
 
 * In multiplayer environments, all players share the same reputation score, which may lead to unexpected gameplay experiences.
-
-# 
-
-**Future Plans**
-
-Im considering implementing individual player reputation tracking for better multiplayer support.
 
 # 
 
