@@ -80,10 +80,10 @@ REP is compatible with Minecraft version 1.20.1 and Forge. It should be compatib
 
 **Contributing**
 
-Contributions to REP are welcome! Please refer to my contribution guidelines for more information on how to submit issues, feature requests, or code contributions. Donating on my [Patreon](https://www.patreon.com/KubikModder) page is also welcomed!
+Contributions to REP are welcome! Please refer to my [contribution guidelines](https://github.com/Kubik-Modder/ReputationMod-1.0/blob/master/CONTRIBUTING.md) for more information on how to submit issues, feature requests, or code contributions. Donating on my [Patreon](https://www.patreon.com/KubikModder) page is also welcomed!
 
 # 
 
 **License**
 
-REP is released under the GNU General Public License version 3 (GPLv3) license. See the LICENSE file for more details.
+REP is released under the GNU General Public License version 3 (GPLv3) license. See the [LICENSE](https://github.com/Kubik-Modder/ReputationMod-1.0/blob/master/LICENSE) file for more details.
