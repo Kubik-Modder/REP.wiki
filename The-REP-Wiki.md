@@ -43,8 +43,6 @@ Reputation influences interactions with villagers and wandering traders:
 * Higher reputation leads to better trade deals.
 * Lower reputation results in inflated prices and potentially fewer trade options.
 * Villagers and wandering traders now reject trades with players who have reputation below 20.
-* Villagers shake their head and play a rejection sound when refusing trades.
-* Wandering traders play a unique rejection sound without animation when refusing trades.
 
 ### Crop Yields
 A new system affects crop yields for players with low reputation:
