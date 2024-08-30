@@ -59,6 +59,12 @@ Completing achievements grants reputation bonuses:
 * +10 reputation for each non-recipe advancement completed.
 * +100 reputation (maximum) for defeating the Ender Dragon or the Wither.
 
+### Explosive Mining Consequences
+Players with low reputation have the risk of ores exploding:
+
+* Ores have a chance to explode when mined if the player's reputation is low.
+* Explosions can damage the player and surrounding blocks, adding risk to resource gathering.
+
 ## Commands
 **/setreputation** : Sets the reputation for the specified player (requires op privileges).
 
